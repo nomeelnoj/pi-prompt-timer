@@ -49,7 +49,7 @@
     "@earendil-works/pi-tui": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "0.87.1",
+    "@earendil-works/pi-coding-agent": "1.10.0",
     "@earendil-works/pi-tui": "0.87.1",
     "@types/node": "22.20.4",
     "jiti": "2.7.0",
